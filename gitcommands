@@ -12,7 +12,7 @@ PS C:\Users\DELL\New folder (3)> git commit -m "message given"
  create mode 100644 set.py
  create mode 100644 task/task1.py
  create mode 100644 task/task2.py
- create mode 100644 task/task3.py
+ create mode 100644 task/task3.py #This is a change here.
  create mode 100644 task/task4.py
  create mode 100644 task/tempCodeRunnerFile.py
 PS C:\Users\DELL\New folder (3)> git remote add origin https://github.com/12apar/Sipalaya.git
@@ -30,3 +30,35 @@ To https://github.com/12apar/Sipalaya.git
  * [new branch]      main -> main
 branch 'main' set up to track 'origin/main'.
 PS C:\Users\DELL\New folder (3)> 
+
+for git branching
+
+S C:\Users\DELL\New folder (3)> git checkout -b new_branch_created
+Switched to a new branch 'new_branch_created'
+PS C:\Users\DELL\New folder (3)> git branch
+  main
+* new_branch_created
+PS C:\Users\DELL\New folder (3)> git add .
+PS C:\Users\DELL\New folder (3)> git commit -m 'new change description .'
+[new_branch_created 9c102f8] new change description .
+ 1 file changed, 32 insertions(+)
+ create mode 100644 gitcommands
+PS C:\Users\DELL\New folder (3)> git branch   
+  main
+* new_branch_created
+PS C:\Users\DELL\New folder (3)> git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+PS C:\Users\DELL\New folder (3)> git merge new_branch_created
+Updating f5ac671..9c102f8
+Fast-forward
+ gitcommands | 32 ++++++++++++++++++++++++++++++++
+ 1 file changed, 32 insertions(+)
+ create mode 100644 gitcommands
+PS C:\Users\DELL\New folder (3)> 
+
+
+for github
+branching
+
+
