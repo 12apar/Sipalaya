@@ -1,0 +1,32 @@
+PS C:\Users\DELL\New folder (3)> git init
+Initialized empty Git repository in C:/Users/DELL/New folder (3)/.git/
+PS C:\Users\DELL\New folder (3)> git add .
+PS C:\Users\DELL\New folder (3)> git commit -m "message given"
+[main (root-commit) f5ac671] message given
+ 11 files changed, 473 insertions(+)
+ create mode 100644 1a.py
+ create mode 100644 conditionalz/decision.py
+ create mode 100644 dict.py
+ create mode 100644 oops.py/inheritance.py
+ create mode 100644 operatorz.py
+ create mode 100644 set.py
+ create mode 100644 task/task1.py
+ create mode 100644 task/task2.py
+ create mode 100644 task/task3.py
+ create mode 100644 task/task4.py
+ create mode 100644 task/tempCodeRunnerFile.py
+PS C:\Users\DELL\New folder (3)> git remote add origin https://github.com/12apar/Sipalaya.git
+PS C:\Users\DELL\New folder (3)> git branch
+* main
+PS C:\Users\DELL\New folder (3)> git push -u origin main
+info: please complete authentication in your browser...
+Enumerating objects: 16, done.
+Counting objects: 100% (16/16), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (14/14), done.
+Writing objects: 100% (16/16), 4.68 KiB | 798.00 KiB/s, done.
+Total 16 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/12apar/Sipalaya.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+PS C:\Users\DELL\New folder (3)> 
